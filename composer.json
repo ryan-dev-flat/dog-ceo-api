@@ -10,7 +10,7 @@
         "ext-yaml": "*",
         "doctrine/annotations": "^1.13",
         "doctrine/cache": "^1.13",
-        "guzzlehttp/guzzle": "~6.5",
+        "guzzlehttp/guzzle": "~7.12",
         "lastguest/murmurhash": "^2.1",
         "sensio/framework-extra-bundle": "~6.2",
         "spatie/array-to-xml": "^2.16",
